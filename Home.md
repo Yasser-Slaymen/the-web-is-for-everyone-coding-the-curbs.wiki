@@ -1,1 +1,3 @@
- # 🧭 Welcome to the the-web-is-for-everyone-coding-the-curbs wiki!
+ #  Welcome to the the-web-is-for-everyone-coding-the-curbs wiki!
+
+## 🧭 Navigeer door deze Wiki heen:
