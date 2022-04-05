@@ -1,6 +1,6 @@
  #  Welcome to the the-web-is-for-everyone-coding-the-curbs wiki!
 
 ## 🧭 Navigeer door deze Wiki heen:
-* ![🤖Anslyes](https://github.com/Yasser-Slaymen/the-web-is-for-everyone-coding-the-curbs/wiki/%F0%9F%A4%96Analyse)
+* [🤖Anslyes](https://github.com/Yasser-Slaymen/the-web-is-for-everyone-coding-the-curbs/wiki/%F0%9F%A4%96Analyse)
 * [🎨 Ontwerp](https://github.com/Yasser-Slaymen/the-web-is-for-everyone-coding-the-curbs/wiki/_new)
 
