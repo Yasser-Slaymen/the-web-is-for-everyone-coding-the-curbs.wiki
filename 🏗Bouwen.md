@@ -29,3 +29,4 @@ Voordat ik begonnen was met programmeren heb ik wat code conventions voor mezelf
 * Cache elementen in variabelen.
 ## Node Js
 * express gebruiken
+* Ejs
