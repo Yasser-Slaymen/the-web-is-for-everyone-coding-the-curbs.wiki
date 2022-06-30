@@ -1,4 +1,4 @@
-## In de ontwerpfase heb ik insperatie  gekeken van [site](https://colorlib.com/wp/free-html5-contact-form-templates/)  met de hulp ook van Charley.
+## In de ontwerpfase heb ik insperatie  gekeken van [site colorlib](https://colorlib.com/wp/free-html5-contact-form-templates/)  met de hulp ook van Charley.
 * De site bestaat uit twee pages.
 1. Home page
 2. formulier page
